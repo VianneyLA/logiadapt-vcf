@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Barthelemy Leclerc
+N:Leclerc;Barthelemy;;;
+ORG:Logiadapt
+TEL;TYPE=WORK,VOICE:+33744095472
+EMAIL;TYPE=WORK:barthelemy.leclerc@logiadapt.fr
+END:VCARD
